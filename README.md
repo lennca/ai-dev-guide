@@ -1,17 +1,19 @@
-# Quartz v5
+# AI Dev Guide
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+A public, beginner-friendly guide to setting up a computer for AI-driven development.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+Read it at https://lennca.github.io/ai-dev-guide/
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+## Writing
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+Pages are Markdown files in `content/`. Preview locally:
 
-## Sponsors
+```bash
+npm ci
+npx quartz plugin install
+npx quartz build --serve
+```
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+Pushing to `main` publishes the site with GitHub Actions.
+
+Built with [Quartz](https://quartz.jzhao.xyz/).

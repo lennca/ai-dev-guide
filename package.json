@@ -1,5 +1,5 @@
 {
-  "name": "@jackyzha0/quartz",
+  "name": "ai-dev-guide",
   "description": "🌱 publish your digital garden and notes as a website",
   "private": true,
   "version": "5.6.0",
@@ -13,16 +13,13 @@
   },
   "scripts": {
     "quartz": "./quartz/bootstrap-cli.mjs",
-    "docs": "npx quartz build --serve -d docs",
     "check": "tsc --noEmit && npx prettier . --check",
     "format": "npx prettier . --write",
     "test": "tsx --test",
     "profile": "0x -D prof ./quartz/bootstrap-cli.mjs build --concurrency=1",
     "install-plugins": "npx tsx ./quartz/plugins/loader/install-plugins.ts",
     "generate-font-metrics": "npx tsx ./quartz/plugins/builtins/generate-font-metrics.ts",
-    "prebuild": "npm run install-plugins",
-    "changeset": "changeset",
-    "version-packages": "changeset version && npm install --package-lock-only --ignore-scripts --no-audit --no-fund"
+    "prebuild": "npm run install-plugins"
   },
   "engines": {
     "npm": ">=10.9.2",
