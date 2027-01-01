@@ -43,5 +43,6 @@ Pushing to `main` publishes the site to GitHub Pages with the workflow in `.gith
 | Problem | Fix |
 | --- | --- |
 | Missing packages or plugins | `npm ci`, then `npx quartz plugin install` |
+| Sidebar links give 404 with `npx serve public` | Use `npx quartz build --serve`. The sidebar links include the `/ai-dev-guide` path from `baseUrl`, which only exists on the published site |
 | Port already in use | Add `--port 3000` |
 | Old pages or 404 after renaming a file | Restart the server and hard-reload the browser |
